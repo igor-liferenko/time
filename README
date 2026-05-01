@@ -26,7 +26,7 @@ Arduino: ( ) (4) (.) (5) ( ) ( ) ( ) ( ) (1) (.) (3) (2)
 
 In ConnectBot add automatic commands as:
 
-    <cmd>; exit
+    exec <cmd>
     <empty line>
 
 and enable "close when connection disappears"
